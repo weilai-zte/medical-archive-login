@@ -2,9 +2,9 @@
   "supabaseUrl": "https://jzymmkvcpexpnxcxzgxr.supabase.co",
   "supabaseKey": "sb_publishable_O6sB_W5I6k31k2nVHa_5YQ_PoXe9v7w",
   "bucket": "medical-archive",
-  "archivePath": "releases/lazy-20261202-r001/bootstrap.zip",
+  "archivePath": "releases/lazy-20261203-r002/bootstrap.zip",
   "loginEmail": "owner@medical-archive.invalid",
   "username": "weilai",
-  "archiveBytes": 882891,
-  "archiveSha256": "cac0499d245ae07509232e395d9d5232d3ac80d160444dd4963e363c77e3dbab"
+  "archiveBytes": 923827,
+  "archiveSha256": "bc6b8477792935179948b4e705e7e92fadb53d1a7167b6334c05d884e958e5d9"
 }
